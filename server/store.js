@@ -3,7 +3,9 @@ import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
-const DATA_DIR = path.join(__dirname, '..', 'data');
+const DATA_DIR = process.env.DATA_DIR
+  ? path.resolve(process.env.DATA_DIR)
+  : path.join(__dirname, '..', 'data');
 const DB_FILE = path.join(DATA_DIR, 'system-db.json');
 
 const RANKS = ['E', 'D', 'C', 'B', 'A', 'S', 'NATIONAL'];
@@ -298,7 +300,14 @@ export function writeDb(db) {
   }
   const tmpFile = `${DB_FILE}.tmp`;
   fs.writeFileSync(tmpFile, JSON.stringify(db, null, 2), 'utf-8');
-  fs.renameSync(tmpFile, DB_FILE);
+  try {
+    fs.renameSync(tmpFile, DB_FILE);
+  } catch {
+    fs.copyFileSync(tmpFile, DB_FILE);
+    try {
+      fs.unlinkSync(tmpFile);
+    } catch {}
+  }
 }
 
 export function addLog(db, type, message) {

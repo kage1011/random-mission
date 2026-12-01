@@ -465,12 +465,13 @@ app.post('/api/quests/:id/release', (req, res) => {
 
 if (fs.existsSync(DIST_DIR)) {
   app.use(express.static(DIST_DIR));
-  app.get('/{*splat}', (_req, res) => {
+  app.get('*', (req, res, next) => {
+    if (req.path.startsWith('/api/')) return next();
     res.sendFile(path.join(DIST_DIR, 'index.html'));
   });
 }
 
-app.listen(PORT, () => {
+app.listen(PORT, '0.0.0.0', () => {
   readDb();
-  console.log(`[SOLO LEVELING SYSTEM] Server online at http://localhost:${PORT}`);
+  console.log(`[SOLO LEVELING SYSTEM] Server online on port ${PORT}`);
 });
