@@ -1,6 +1,6 @@
 services:
   - type: web
-    name: solo-leveling-system
+    name: random-mission
     runtime: node
     plan: free
     buildCommand: npm install && npm run build
