@@ -1,0 +1,435 @@
+{
+  "settings": {
+    "allowMultipleActiveQuests": false,
+    "autoLevelUp": true
+  },
+  "players": [
+    {
+      "userId": "SL-001",
+      "name": "Sung Jin-Woo",
+      "avatar": "data:image/webp;base64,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",
+      "level": 49,
+      "rank": "S",
+      "job": "Shadow Monarch",
+      "title": "Wolf Slayer",
+      "hp": 8820,
+      "maxHp": 8820,
+      "mp": 4180,
+      "maxMp": 4180,
+      "xp": 6000,
+      "maxXp": 4484155,
+      "fatigue": 0,
+      "stats": {
+        "str": 132,
+        "agi": 128,
+        "vit": 125,
+        "int": 140,
+        "per": 109
+      },
+      "availablePoints": 0,
+      "gold": 125000,
+      "createdAt": "2026-12-01T11:46:30.155Z",
+      "updatedAt": "2026-12-01T16:48:07.600Z"
+    },
+    {
+      "userId": "SL-002",
+      "name": "Cha Hae-In",
+      "avatar": "preset:sword",
+      "level": 42,
+      "rank": "S",
+      "job": "Sword Dancer",
+      "title": "The Dancer",
+      "hp": 6900,
+      "maxHp": 6900,
+      "mp": 2400,
+      "maxMp": 2400,
+      "xp": 1100,
+      "maxXp": 2800,
+      "fatigue": 8,
+      "stats": {
+        "str": 118,
+        "agi": 138,
+        "vit": 98,
+        "int": 76,
+        "per": 112
+      },
+      "availablePoints": 3,
+      "gold": 98000,
+      "createdAt": "2026-12-01T11:46:30.155Z",
+      "updatedAt": "2026-12-01T11:46:30.155Z"
+    },
+    {
+      "userId": "SL-003",
+      "name": "Yoo Jin-Ho",
+      "avatar": "preset:tanker",
+      "level": 14,
+      "rank": "D",
+      "job": "Tanker",
+      "title": "Loyal Vice Master",
+      "hp": 2150,
+      "maxHp": 2150,
+      "mp": 580,
+      "maxMp": 580,
+      "xp": 420,
+      "maxXp": 1200,
+      "fatigue": 24,
+      "stats": {
+        "str": 34,
+        "agi": 26,
+        "vit": 48,
+        "int": 28,
+        "per": 24
+      },
+      "availablePoints": 2,
+      "gold": 450000,
+      "createdAt": "2026-12-01T11:46:30.155Z",
+      "updatedAt": "2026-12-01T11:46:30.155Z"
+    },
+    {
+      "userId": "SL-004",
+      "name": "Lee Joo-Hee",
+      "level": 21,
+      "rank": "B",
+      "job": "Healer",
+      "title": "Gentle Light",
+      "hp": 2600,
+      "maxHp": 2600,
+      "mp": 3100,
+      "maxMp": 3100,
+      "xp": 780,
+      "maxXp": 1600,
+      "fatigue": 15,
+      "stats": {
+        "str": 22,
+        "agi": 35,
+        "vit": 42,
+        "int": 96,
+        "per": 64
+      },
+      "availablePoints": 4,
+      "gold": 32000,
+      "createdAt": "2026-12-01T11:46:30.155Z",
+      "updatedAt": "2026-12-01T11:48:46.647Z"
+    }
+  ],
+  "quests": [
+    {
+      "id": "Q-001",
+      "title": "Daily Quest: Preparation to Become Powerful",
+      "description": "Hoàn thành bài tập thể lực cường độ cao: 100 Push-ups, 100 Sit-ups, 100 Squats và chạy bộ 10km.",
+      "rank": "E",
+      "type": "DAILY",
+      "xpReward": 400,
+      "rewardText": "Status Recovery + 3 Ability Points + Random Blessed Box",
+      "penaltyText": "Chuyển đến Penalty Zone trong 4 giờ",
+      "status": "completed",
+      "assignedTo": "SL-001",
+      "assignedToName": "Sung Jin-Woo",
+      "assignedAt": "2026-12-01T16:48:03.723Z",
+      "completedAt": "2026-12-01T16:48:07.600Z",
+      "createdAt": "2026-12-01T11:46:30.155Z",
+      "updatedAt": "2026-12-01T16:48:07.600Z"
+    },
+    {
+      "id": "Q-002",
+      "title": "Double Dungeon: Cartenon Temple",
+      "description": "Giải mã 3 điều răn của Tượng Thần và sống sót qua thử thách cuối cùng trong hầm ngục kép.",
+      "rank": "S",
+      "type": "URGENT",
+      "xpReward": 2500,
+      "rewardText": "System Awakening + Secret Key of Cartenon",
+      "penaltyText": "Trái tim ngừng đập",
+      "status": "completed",
+      "assignedTo": "SL-001",
+      "assignedToName": "Sung Jin-Woo",
+      "assignedAt": "2026-12-01T16:46:52.617Z",
+      "completedAt": "2026-12-01T16:47:00.943Z",
+      "createdAt": "2026-12-01T11:46:30.155Z",
+      "updatedAt": "2026-12-01T16:47:00.943Z"
+    },
+    {
+      "id": "Q-003",
+      "title": "Subjugate Blood-Red Commander Igris",
+      "description": "Tiêu diệt kỵ sĩ gác ngai vàng Blood-Red Commander Igris trong nhiệm vụ chuyển chức.",
+      "rank": "A",
+      "type": "JOB_CHANGE",
+      "xpReward": 1800,
+      "rewardText": "Knight Killer + Shadow Extraction Unlock",
+      "penaltyText": "Thất bại chuyển chức",
+      "status": "assigned",
+      "assignedTo": "SL-001",
+      "assignedToName": "Sung Jin-Woo",
+      "assignedAt": "2026-12-01T16:48:36.924Z",
+      "completedAt": null,
+      "createdAt": "2026-12-01T11:46:30.155Z",
+      "updatedAt": "2026-12-01T16:48:36.924Z"
+    },
+    {
+      "id": "Q-004",
+      "title": "Clear C-Rank Gate: Spider Nest",
+      "description": "Dọn sạch đàn nhện khổng lồ và thu thập 20 lõi ma thuật cấp C.",
+      "rank": "C",
+      "type": "DUNGEON",
+      "xpReward": 750,
+      "rewardText": "50,000 Gold + Poison Resistance +1",
+      "penaltyText": "Mất 30% HP tối đa",
+      "status": "completed",
+      "assignedTo": "SL-001",
+      "assignedToName": "Sung Jin-Woo",
+      "assignedAt": "2026-12-01T16:47:29.708Z",
+      "completedAt": "2026-12-01T16:47:33.672Z",
+      "createdAt": "2026-12-01T11:46:30.155Z",
+      "updatedAt": "2026-12-01T16:47:33.672Z"
+    },
+    {
+      "id": "Q-005",
+      "title": "Defeat Ice Bears in Red Gate",
+      "description": "Săn lùng thủ lĩnh Ice Bear Alpha trong cánh cổng đỏ băng giá trước khi bão tuyết ập đến.",
+      "rank": "B",
+      "type": "DUNGEON",
+      "xpReward": 1200,
+      "rewardText": "Frost Resistance Cloak + 5 Ability Points",
+      "penaltyText": "Kẹt lại trong Red Gate",
+      "status": "completed",
+      "assignedTo": "SL-001",
+      "assignedToName": "Sung Jin-Woo",
+      "assignedAt": "2026-12-01T16:47:42.943Z",
+      "completedAt": "2026-12-01T16:47:48.076Z",
+      "createdAt": "2026-12-01T11:46:30.155Z",
+      "updatedAt": "2026-12-01T16:47:48.076Z"
+    },
+    {
+      "id": "Q-006",
+      "title": "Emergency Quest: Defeat the Enemies!",
+      "description": "Xử lý toàn bộ thợ săn phản bội đang có ý định sát hại tổ đội trong hầm ngục.",
+      "rank": "B",
+      "type": "URGENT",
+      "xpReward": 1100,
+      "rewardText": "Title: Slayer of Traitors + Full Recovery",
+      "penaltyText": "Tử vong ngay lập tức",
+      "status": "available",
+      "assignedTo": null,
+      "assignedToName": null,
+      "assignedAt": null,
+      "completedAt": null,
+      "createdAt": "2026-12-01T11:46:30.155Z",
+      "updatedAt": "2026-12-01T11:46:30.155Z"
+    },
+    {
+      "id": "Q-007",
+      "title": "Demon Castle: Collect 10,000 Demon Souls",
+      "description": "Thu thập linh hồn quỷ tại tầng 1-50 của Lâu đài Quỷ để mở khóa tầng tiếp theo.",
+      "rank": "A",
+      "type": "DUNGEON",
+      "xpReward": 1950,
+      "rewardText": "Elixir of Life Recipe Ingredient",
+      "penaltyText": "Mất toàn bộ tiến trình tầng",
+      "status": "completed",
+      "assignedTo": "SL-001",
+      "assignedToName": "Sung Jin-Woo",
+      "assignedAt": "2026-12-01T16:47:17.515Z",
+      "completedAt": "2026-12-01T16:47:23.685Z",
+      "createdAt": "2026-12-01T11:46:30.155Z",
+      "updatedAt": "2026-12-01T16:47:23.685Z"
+    },
+    {
+      "id": "Q-008",
+      "title": "Patrol D-Rank Goblin Cavern",
+      "description": "Hỗ trợ đội trinh sát dọn sạch hang Goblin và bảo vệ thợ khai thác đá mana.",
+      "rank": "D",
+      "type": "NORMAL",
+      "xpReward": 450,
+      "rewardText": "15,000 Gold + Mana Crystal x5",
+      "penaltyText": "Giảm danh tiếng Hiệp hội",
+      "status": "completed",
+      "assignedTo": "SL-001",
+      "assignedToName": "Sung Jin-Woo",
+      "assignedAt": "2026-12-01T16:47:36.109Z",
+      "completedAt": "2026-12-01T16:47:40.593Z",
+      "createdAt": "2026-12-01T11:46:30.155Z",
+      "updatedAt": "2026-12-01T16:47:40.593Z"
+    }
+  ],
+  "logs": [
+    {
+      "id": "LOG-1796143716924-HG8Q",
+      "type": "ASSIGN",
+      "message": "Quest [Q-003] \"Subjugate Blood-Red Commander Igris\" assigned to [SL-001] Sung Jin-Woo.",
+      "timestamp": "2026-12-01T16:48:36.924Z"
+    },
+    {
+      "id": "LOG-1796143687600-OHLU",
+      "type": "COMPLETE",
+      "message": "[SL-001] Sung Jin-Woo completed [Q-001] (+400 XP).",
+      "timestamp": "2026-12-01T16:48:07.600Z"
+    },
+    {
+      "id": "LOG-1796143683723-U4FT",
+      "type": "ASSIGN",
+      "message": "Quest [Q-001] \"Daily Quest: Preparation to Become Powerful\" assigned to [SL-001] Sung Jin-Woo.",
+      "timestamp": "2026-12-01T16:48:03.723Z"
+    },
+    {
+      "id": "LOG-1796143681572-5BUM",
+      "type": "STAT",
+      "message": "[SL-001] Sung Jin-Woo allocated +1 VIT.",
+      "timestamp": "2026-12-01T16:48:01.572Z"
+    },
+    {
+      "id": "LOG-1796143681361-5V6Z",
+      "type": "STAT",
+      "message": "[SL-001] Sung Jin-Woo allocated +1 VIT.",
+      "timestamp": "2026-12-01T16:48:01.361Z"
+    },
+    {
+      "id": "LOG-1796143681244-ZCAJ",
+      "type": "STAT",
+      "message": "[SL-001] Sung Jin-Woo allocated +1 VIT.",
+      "timestamp": "2026-12-01T16:48:01.244Z"
+    },
+    {
+      "id": "LOG-1796143681107-Z952",
+      "type": "STAT",
+      "message": "[SL-001] Sung Jin-Woo allocated +1 VIT.",
+      "timestamp": "2026-12-01T16:48:01.107Z"
+    },
+    {
+      "id": "LOG-1796143680971-MP2B",
+      "type": "STAT",
+      "message": "[SL-001] Sung Jin-Woo allocated +1 VIT.",
+      "timestamp": "2026-12-01T16:48:00.971Z"
+    },
+    {
+      "id": "LOG-1796143680669-V5NK",
+      "type": "STAT",
+      "message": "[SL-001] Sung Jin-Woo allocated +1 VIT.",
+      "timestamp": "2026-12-01T16:48:00.669Z"
+    },
+    {
+      "id": "LOG-1796143680538-EPXE",
+      "type": "STAT",
+      "message": "[SL-001] Sung Jin-Woo allocated +1 VIT.",
+      "timestamp": "2026-12-01T16:48:00.538Z"
+    },
+    {
+      "id": "LOG-1796143680403-B5IC",
+      "type": "STAT",
+      "message": "[SL-001] Sung Jin-Woo allocated +1 VIT.",
+      "timestamp": "2026-12-01T16:48:00.403Z"
+    },
+    {
+      "id": "LOG-1796143680227-F5P9",
+      "type": "STAT",
+      "message": "[SL-001] Sung Jin-Woo allocated +1 VIT.",
+      "timestamp": "2026-12-01T16:48:00.227Z"
+    },
+    {
+      "id": "LOG-1796143680084-7ZK1",
+      "type": "STAT",
+      "message": "[SL-001] Sung Jin-Woo allocated +1 VIT.",
+      "timestamp": "2026-12-01T16:48:00.084Z"
+    },
+    {
+      "id": "LOG-1796143668076-O8N0",
+      "type": "COMPLETE",
+      "message": "[SL-001] Sung Jin-Woo completed [Q-005] (+1200 XP).",
+      "timestamp": "2026-12-01T16:47:48.076Z"
+    },
+    {
+      "id": "LOG-1796143662943-LUUF",
+      "type": "ASSIGN",
+      "message": "Quest [Q-005] \"Defeat Ice Bears in Red Gate\" assigned to [SL-001] Sung Jin-Woo.",
+      "timestamp": "2026-12-01T16:47:42.943Z"
+    },
+    {
+      "id": "LOG-1796143660593-MP16",
+      "type": "COMPLETE",
+      "message": "[SL-001] Sung Jin-Woo completed [Q-008] (+450 XP).",
+      "timestamp": "2026-12-01T16:47:40.593Z"
+    },
+    {
+      "id": "LOG-1796143656109-VQYE",
+      "type": "ASSIGN",
+      "message": "Quest [Q-008] \"Patrol D-Rank Goblin Cavern\" assigned to [SL-001] Sung Jin-Woo.",
+      "timestamp": "2026-12-01T16:47:36.109Z"
+    },
+    {
+      "id": "LOG-1796143653672-QUTA",
+      "type": "COMPLETE",
+      "message": "[SL-001] Sung Jin-Woo completed [Q-004] (+750 XP).",
+      "timestamp": "2026-12-01T16:47:33.672Z"
+    },
+    {
+      "id": "LOG-1796143649708-NJMT",
+      "type": "ASSIGN",
+      "message": "Quest [Q-004] \"Clear C-Rank Gate: Spider Nest\" assigned to [SL-001] Sung Jin-Woo.",
+      "timestamp": "2026-12-01T16:47:29.708Z"
+    },
+    {
+      "id": "LOG-1796143643685-AP0P",
+      "type": "COMPLETE",
+      "message": "[SL-001] Sung Jin-Woo completed [Q-007] (+1950 XP).",
+      "timestamp": "2026-12-01T16:47:23.685Z"
+    },
+    {
+      "id": "LOG-1796143637515-JMIA",
+      "type": "ASSIGN",
+      "message": "Quest [Q-007] \"Demon Castle: Collect 10,000 Demon Souls\" assigned to [SL-001] Sung Jin-Woo.",
+      "timestamp": "2026-12-01T16:47:17.515Z"
+    },
+    {
+      "id": "LOG-1796143620944-3RKY",
+      "type": "COMPLETE",
+      "message": "[SL-001] Sung Jin-Woo completed [Q-002] (+2500 XP, LEVEL UP +1!).",
+      "timestamp": "2026-12-01T16:47:00.944Z"
+    },
+    {
+      "id": "LOG-1796143612617-JD4T",
+      "type": "ASSIGN",
+      "message": "Quest [Q-002] \"Double Dungeon: Cartenon Temple\" assigned to [SL-001] Sung Jin-Woo.",
+      "timestamp": "2026-12-01T16:46:52.617Z"
+    },
+    {
+      "id": "LOG-1796143605312-7V0E",
+      "type": "QUEST",
+      "message": "Released Quest [Q-001] from [SL-001] back to pool.",
+      "timestamp": "2026-12-01T16:46:45.312Z"
+    },
+    {
+      "id": "LOG-1796143575862-72LT",
+      "type": "COMPLETE",
+      "message": "[SL-001] Sung Jin-Woo completed [Q-001] (+400 XP).",
+      "timestamp": "2026-12-01T16:46:15.862Z"
+    },
+    {
+      "id": "LOG-1796143546613-9Y5E",
+      "type": "ASSIGN",
+      "message": "Quest [Q-001] \"Daily Quest: Preparation to Become Powerful\" assigned to [SL-001] Sung Jin-Woo.",
+      "timestamp": "2026-12-01T16:45:46.613Z"
+    },
+    {
+      "id": "LOG-1796143479623-X7WR",
+      "type": "PLAYER",
+      "message": "Modified Player [SL-001] Sung Jin-Woo.",
+      "timestamp": "2026-12-01T16:44:39.624Z"
+    },
+    {
+      "id": "LOG-1796125726647-ZWDB",
+      "type": "PLAYER",
+      "message": "Modified Player [SL-004] Lee Joo-Hee.",
+      "timestamp": "2026-12-01T11:48:46.647Z"
+    },
+    {
+      "id": "LOG-1796125707083-5RHA",
+      "type": "PLAYER",
+      "message": "Modified Player [SL-004] Lee Joo-Hee.",
+      "timestamp": "2026-12-01T11:48:27.083Z"
+    },
+    {
+      "id": "LOG-INIT",
+      "type": "SYSTEM",
+      "message": "SYSTEM INITIALIZED. Welcome, Player.",
+      "timestamp": "2026-12-01T11:46:30.155Z"
+    }
+  ]
+}
